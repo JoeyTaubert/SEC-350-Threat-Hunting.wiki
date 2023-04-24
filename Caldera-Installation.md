@@ -16,3 +16,14 @@ Agent install is earily similar to wazuh, you click deploy an agent, choose whic
 Reference: https://readthedocs.org/projects/caldera/downloads/pdf/latest/
 
 1. turn off windows antivirus
+
+# TTP 1 masquereding built in system executable
+
+`Add-Type -TypeDefinition @'`
+`public class Test {`
+    `public static void Main(string[] args) {`
+        `System.Console.WriteLine("tweet, tweet");`
+    `}`
+`}`
+`'@ -OutputAssembly "$Env:windir\Temp\svchost.exe"`
+`Start-Process -FilePath "$Env:windir\Temp\svchost.exe"`
