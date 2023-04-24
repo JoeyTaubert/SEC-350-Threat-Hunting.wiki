@@ -12,3 +12,5 @@ Username: red
 
 # Agent Install
 Reference: https://readthedocs.org/projects/caldera/downloads/pdf/latest/
+
+1. turn off windows antivirus
