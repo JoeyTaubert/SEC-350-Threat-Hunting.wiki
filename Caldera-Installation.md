@@ -11,6 +11,8 @@ Username: red
 <br>Password: Q6h4wlvAdtnjqmcaB5UpZOusKQunS2agMoN_RxNMdCw
 
 # Agent Install
+
+Agent install is earily similar to wazuh, you click deploy an agent, choose which OS your agent is on, choose which type of caldera to install (sandcat) and configure the agents contact to be the c2 server (deployer) which we managed to be mgmt01 (172.16.150.10)
 Reference: https://readthedocs.org/projects/caldera/downloads/pdf/latest/
 
 1. turn off windows antivirus
