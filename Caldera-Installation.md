@@ -19,11 +19,11 @@ Reference: https://readthedocs.org/projects/caldera/downloads/pdf/latest/
 
 # TTP 1 masquereding built in system executable
 
-`Add-Type -TypeDefinition @'`
-`public class Test {`
-    `public static void Main(string[] args) {`
-        `System.Console.WriteLine("tweet, tweet");`
-    `}`
-`}`
-`'@ -OutputAssembly "$Env:windir\Temp\svchost.exe"`
-`Start-Process -FilePath "$Env:windir\Temp\svchost.exe"`
+`Add-Type -TypeDefinition @'` <br>
+`public class Test {` <br>
+    `public static void Main(string[] args) {` <br>
+        `System.Console.WriteLine("tweet, tweet");` <br>
+    `}` <br>
+`}` <br>
+`'@ -OutputAssembly "$Env:windir\Temp\svchost.exe"` <br>
+`Start-Process -FilePath "$Env:windir\Temp\svchost.exe"` 
