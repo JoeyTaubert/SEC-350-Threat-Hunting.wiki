@@ -5,7 +5,8 @@ Reference: https://caldera.readthedocs.io/en/latest/Installing-CALDERA.html
 2. cd caldera
 3. pip3install -r requirements.txt
 4. python3 server.py --insecure
-💡 We needed to install python3 and python3-pip 
+<br>💡 We needed to install python3 and python3-pip 
+<br>💡 Find password for red in caldera/conf/local.yml
 
 Username: red 
 <br>Password: Q6h4wlvAdtnjqmcaB5UpZOusKQunS2agMoN_RxNMdCw
