@@ -17,9 +17,16 @@ Reference: https://caldera.readthedocs.io/en/latest/Installing-CALDERA.html
 ## Agents
 ### Agent Install
 
-Agent install is earily similar to wazuh, you click deploy an agent, choose which OS your agent is on, choose which type of caldera to install (sandcat) and configure the agents contact to be the c2 server (deployer) which we managed to be mgmt01 (172.16.150.10) <br>
-Reference: https://readthedocs.org/projects/caldera/downloads/pdf/latest/
+Agent install is earily similar to wazuh:
+1. Click deploy an agent 
+2. Choose which OS your agent is on (Windows) 
+3. Choose which type of Caldera agent to install (sandcat)
+4. Configure the agent's contact to be the c2 server, which is mgmt01 (172.16.150.10) <br>
+Reference: https://readthedocs.org/projects/caldera/downloads/pdf/latest/\
+![image](https://user-images.githubusercontent.com/71150744/235331353-23d77ee8-38f0-4640-8f93-a7af90a165b7.png)
 
+
+On the client: 
 1. Turn off Windows Anti-virus real-time protection
 2. Run the provided command 
 <pre>
