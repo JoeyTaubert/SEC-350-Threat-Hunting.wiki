@@ -28,7 +28,9 @@
 ![image](https://user-images.githubusercontent.com/71150744/235331920-6517c307-60b1-4617-9138-590d9d58927a.png)
 <br>💡We were having issues with the Guest account, so we had to open Explorer via Task Manager. We need to investigate why these issues were occuring (permissions missing possibly).
 
-5. Wazuh capture of TTP1 happening:
+### Wazuh
+
+1. Wazuh capture of TTP1 happening:
 <br>![image](https://user-images.githubusercontent.com/71150744/235331955-a4b63c4e-7a01-44b8-b432-a43364ca301a.png)
 <br>![image](https://user-images.githubusercontent.com/71150744/235331966-4581477d-baf4-4fce-b82f-45040ec164ac.png)
 
@@ -45,7 +47,7 @@
 <br> ![image](https://user-images.githubusercontent.com/71150667/235415002-6aa39f12-6fb4-41e3-9f88-b2b19ce70fa4.png)
 <br> ![image](https://user-images.githubusercontent.com/71150667/235415110-467ae56e-9aba-4aab-a6b2-1a44c3c6a51a.png)
 
-**WAZUH FOR TTP2**
+### Wazuh
 
 1. Edit the `C:\Program Files(x86)\ossec-agent\ossec.conf` on the agent to include the following line:
 <br>`<directories check_all="yes" report_changes="yes" realtime="yes">C:\Windows\Temp</directories>`
@@ -79,6 +81,8 @@
 <br> ![image](https://user-images.githubusercontent.com/71150667/235416177-7610dd2e-74ed-438c-b1a0-9ef5ddf7d205.png)
 <br> cleanup: ![image](https://user-images.githubusercontent.com/71150667/235416207-ce6d8776-d500-4e72-a2d4-dd9004c05711.png)
 
-4. Wazuh Detection: no registry alert, but we do have an alert for explorer.exe being restarted with the wazuh alert being "The Shell stopped unexpectedly" which is definitley suspicous and a reason for investigation into why explorer.exe is being restarted
-![image](https://user-images.githubusercontent.com/71150667/235416358-edaa51e0-717d-43b6-8561-5b97b875b08c.png)
+### Wazuh
 
+1. Wazuh Detection: no registry alert, but we do have an alert for explorer.exe being restarted with the wazuh alert being "The Shell stopped unexpectedly" which is definitley suspicous and a reason for investigation into why explorer.exe is being restarted
+![image](https://user-images.githubusercontent.com/71150667/235416358-edaa51e0-717d-43b6-8561-5b97b875b08c.png)
+💡There is a way for `syscheck` to monitor registry keys by defining the registry key in `ossec.conf` on the agent. However, we were not able to get this to function properly after a couple hours of troubleshooting. 
