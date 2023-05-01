@@ -50,4 +50,12 @@
 <br>![image](https://user-images.githubusercontent.com/71150744/235389395-8dd4d5a7-3b10-4b7a-b878-4ef9cbbf69fe.png)
 <br>![image](https://user-images.githubusercontent.com/71150744/235389362-0d484ddc-4d68-45f9-94d6-2883127fb67c.png)
 
-# TTP3:: ()
+# TTP3: Activating NoDesktop Group policy via registry edit
+
+1. Use T1112 ability which modifies the registry of the current logged in user and removes the icons from that users desktop
+
+2. In order for policy to apply either a computer restart needs to occur or what we found is restarting explorer.exe via task manager or command line also applies the policies
+
+3. Run caldera operation with both registry edit TTP and the malicious cmdlet restarting explorer.exe automatically
+
+4. Wazuh Detection
