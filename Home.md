@@ -1,9 +1,9 @@
 Welcome to the SEC-350-Threat-Hunting homepage!
 
 # Navigation
-See information on our Caldera setup here: []()
+See information on our Caldera setup here: [Caldera](https://github.com/JoeyTaubert/SEC-350-Threat-Hunting/wiki/Caldera)
 
-See information about our TTPs here: []()
+See information about our TTPs here: [TTPs]()
 
 # Documentation
 
