@@ -33,6 +33,26 @@
 <br>![image](https://user-images.githubusercontent.com/71150744/235331966-4581477d-baf4-4fce-b82f-45040ec164ac.png)
 
 # TTP2: Masquerading: Match Legitimate Name or Location (T1036.005)
+
+1. Put script on github, caldera couldnt run one it in one liner form so only other solution was to run the script from github, the script is originally from caldera but edited by us to be a script instead of a one liner (caldera only runs one liners)
+<br> script: https://github.com/JoeyTaubert/SEC-350-Threat-Hunting/blob/main/machete-masquerede.ps1
+<br> ![image](https://user-images.githubusercontent.com/71150667/235414397-77520114-5c38-4797-b93f-db22cc00cfc4.png)
+<br> ![image](https://user-images.githubusercontent.com/71150667/235414464-54dfa01a-5d48-4431-bd66-ecc83e9e735f.png)
+
+
+
+2. Invokes webrequest, running script. Adds and executes a fake svc.exe host, hypothetically could run malicous code, in our case it just runs a fake command line which causes cmd to popup real quick (shown in video)
+<br> ![image](https://user-images.githubusercontent.com/71150667/235415002-6aa39f12-6fb4-41e3-9f88-b2b19ce70fa4.png)
+<br> ![image](https://user-images.githubusercontent.com/71150667/235415110-467ae56e-9aba-4aab-a6b2-1a44c3c6a51a.png)
+
+
+
+
+
+
+
+**WAZUH FOR TTP2**
+
 1. Edit the `C:\Program Files(x86)\ossec-agent\ossec.conf` on the agent to include the following line:
 <br>`<directories check_all="yes" report_changes="yes" realtime="yes">C:\Windows\Temp</directories>`
 
