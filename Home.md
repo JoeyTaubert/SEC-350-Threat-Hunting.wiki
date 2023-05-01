@@ -1,9 +1,6 @@
 Welcome to the SEC-350-Threat-Hunting homepage!
 
-
-![image](https://user-images.githubusercontent.com/71150667/235408870-f70ea10b-c1eb-421b-8eb8-33bbfc0d3f5d.png)
-
-
+![](https://caldera.mitre.org/img/caldera-logo.png)
 
 # Navigation
 See information on our Caldera setup here: [Caldera](https://github.com/JoeyTaubert/SEC-350-Threat-Hunting/wiki/Caldera)
