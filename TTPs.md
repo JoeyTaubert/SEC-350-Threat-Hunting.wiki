@@ -45,12 +45,6 @@
 <br> ![image](https://user-images.githubusercontent.com/71150667/235415002-6aa39f12-6fb4-41e3-9f88-b2b19ce70fa4.png)
 <br> ![image](https://user-images.githubusercontent.com/71150667/235415110-467ae56e-9aba-4aab-a6b2-1a44c3c6a51a.png)
 
-
-
-
-
-
-
 **WAZUH FOR TTP2**
 
 1. Edit the `C:\Program Files(x86)\ossec-agent\ossec.conf` on the agent to include the following line:
@@ -68,7 +62,7 @@
 
 4. Find the associated log entry in Wazuh
 <br>![image](https://user-images.githubusercontent.com/71150744/235389395-8dd4d5a7-3b10-4b7a-b878-4ef9cbbf69fe.png)
-<br>![image](https://user-images.githubusercontent.com/71150744/235389362-0d484ddc-4d68-45f9-94d6-2883127fb67c.png)
+<br>![image](https://user-images.githubusercontent.com/71150667/235416803-b6c7146d-3782-4139-83c5-a28fded1a4af.png)
 
 # TTP3: Activating NoDesktop Group policy via registry edit
 
