@@ -2,8 +2,7 @@
 
 1. Use “Activate Guest Account” ability in caldera, add to machetettp1 adversary: “Account manipulation”
 <br>![image](https://user-images.githubusercontent.com/71150744/235331791-8d031d2a-0304-45bd-a3a1-ff1bb94665e2.png)
-<br>
-![image](https://user-images.githubusercontent.com/71150744/235331800-8a557a6e-4b39-4a23-953d-9827c6c29b37.png)
+<br>![image](https://user-images.githubusercontent.com/71150744/235331800-8a557a6e-4b39-4a23-953d-9827c6c29b37.png)
 
 💡Cmd command it executes:
 <br>![image](https://user-images.githubusercontent.com/71150744/235331805-39ac70a0-42b4-4f71-8ac9-35f028e3b06c.png)
@@ -35,10 +34,9 @@
 
 # TTP2: Masquerading: Match Legitimate Name or Location (T1036.005)
 1. Edit the C:\Program Files(x86)\ossec-agent\ossec.conf to include the following line:
-<pre>
-<directories check_all="yes" report_changes="yes" realtime="yes">C:\Windows\Temp</directories>
-</pre>
-💡We also edited the <frequency></frequency> to 60. This will enable file integrity monitoring in the Temp directory.
+<br>`<directories check_all="yes" report_changes="yes" realtime="yes">C:\Windows\Temp</directories>`
+
+💡We also edited the `<frequency></frequency>` to 60. This will enable file integrity monitoring checks every 60 seconds in the Temp directory.
 <br>Reference: [wazuh.com](https://documentation.wazuh.com/current/proof-of-concept-guide/poc-file-integrity-monitoring.html)
 
 2. Restart the WazuhSvc service on the Windows Agent
@@ -46,6 +44,8 @@
 <br><code>NET START WazuhSvc</code>
 
 3. Run the Caldera emulation to masquerade a malicious file as <code>svchost.exe</code>
+
+4. Find the associated log entry in Wazuh
 <br>![image](https://user-images.githubusercontent.com/71150744/235389395-8dd4d5a7-3b10-4b7a-b878-4ef9cbbf69fe.png)
 <br>![image](https://user-images.githubusercontent.com/71150744/235389362-0d484ddc-4d68-45f9-94d6-2883127fb67c.png)
 
