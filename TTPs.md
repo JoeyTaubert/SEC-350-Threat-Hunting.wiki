@@ -73,9 +73,18 @@
 # TTP3: Activating NoDesktop Group policy via registry edit
 
 1. Use T1112 ability which modifies the registry of the current logged in user and removes the icons from that users desktop
+<br> ![image](https://user-images.githubusercontent.com/71150667/235415844-27be0689-bfd2-4427-9d41-ae4a162cba55.png)
+<br> ![image](https://user-images.githubusercontent.com/71150667/235415903-ef47008e-88ab-4daa-ad69-70f9848a1293.png)
+<br> ![image](https://user-images.githubusercontent.com/71150667/235416103-b2981e7d-97e6-4d67-a852-f900f8e7c5ef.png)
 
 2. In order for policy to apply either a computer restart needs to occur or what we found is restarting explorer.exe via task manager or command line also applies the policies
+<br> ![image](https://user-images.githubusercontent.com/71150667/235415968-7c4aed9d-49ae-4bae-b3e4-5c65c02a5e02.png)
+<br> ![image](https://user-images.githubusercontent.com/71150667/235416001-6393c774-e034-4887-9149-8dd82530cbb7.png)
 
-3. Run caldera operation with both registry edit TTP and the malicious cmdlet restarting explorer.exe automatically
+3. Run caldera operation with both registry edit TTP and the malicious cmdlet restarting explorer.exe automatically, after which the user wont have any desktop icons which is something malware might do or an attacker might do to scare the target
+<br> ![image](https://user-images.githubusercontent.com/71150667/235416177-7610dd2e-74ed-438c-b1a0-9ef5ddf7d205.png)
+<br> cleanup: ![image](https://user-images.githubusercontent.com/71150667/235416207-ce6d8776-d500-4e72-a2d4-dd9004c05711.png)
 
-4. Wazuh Detection
+4. Wazuh Detection: no registry alert, but we do have an alert for explorer.exe being restarted with the wazuh alert being "The Shell stopped unexpectedly" which is definitley suspicous and a reason for investigation into why explorer.exe is being restarted
+![image](https://user-images.githubusercontent.com/71150667/235416358-edaa51e0-717d-43b6-8561-5b97b875b08c.png)
+
