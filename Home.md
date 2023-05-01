@@ -1,4 +1,4 @@
-Welcome to the SEC-350-Threat-Hunting homepage!
+Welcome Joey and Ryans SEC-350-Threat-Hunting homepage!
 
 ![](https://caldera.mitre.org/img/caldera-logo.png)
 
