@@ -34,7 +34,7 @@
 
 # TTP2: Masquerading: Match Legitimate Name or Location (T1036.005)
 
-1. Put script on github, caldera couldnt run one it in one liner form so only other solution was to run the script from github, the script is originally from caldera but edited by us to be a script instead of a one liner (caldera only runs one liners)
+1. Put script on github, originally caldera provided one liner that wouldn't run, we changed it to a script and it did run, had caldera run script through an invoke-webrequest command instead
 <br> script: https://github.com/JoeyTaubert/SEC-350-Threat-Hunting/blob/main/machete-masquerede.ps1
 <br> ![image](https://user-images.githubusercontent.com/71150667/235414397-77520114-5c38-4797-b93f-db22cc00cfc4.png)
 <br> ![image](https://user-images.githubusercontent.com/71150667/235414464-54dfa01a-5d48-4431-bd66-ecc83e9e735f.png)
