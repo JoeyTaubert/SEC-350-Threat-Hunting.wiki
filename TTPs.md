@@ -66,7 +66,7 @@
 <br>![image](https://user-images.githubusercontent.com/71150667/235416872-6b2ae918-eec0-45d0-a78f-388e9acf3b6d.png)
 <br>![image](https://user-images.githubusercontent.com/71150667/235416803-b6c7146d-3782-4139-83c5-a28fded1a4af.png)
 
-# TTP3: Activating NoDesktop Group policy via registry edit
+# TTP3: Activating NoDesktop Group policy via registry edit (T1112)
 
 1. Use T1112 ability which modifies the registry of the current logged in user and removes the icons from that users desktop
 <br> ![image](https://user-images.githubusercontent.com/71150667/235415844-27be0689-bfd2-4427-9d41-ae4a162cba55.png)
