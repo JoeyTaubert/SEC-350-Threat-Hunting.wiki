@@ -1,13 +1,13 @@
 # TTP1: Machetes’ local Guest enable/ guest login of wks01 (T1078.001/T1615)
 
-1. Use “Activate Guest Account” ability in caldera, add to machetettp1 adversary: “Account manipulation”
+1. Use “Activate Guest Account” ability in CALDERA, add to machetettp1 adversary: “Account manipulation”
 <br>![image](https://user-images.githubusercontent.com/71150744/235331791-8d031d2a-0304-45bd-a3a1-ff1bb94665e2.png)
 <br>![image](https://user-images.githubusercontent.com/71150744/235331800-8a557a6e-4b39-4a23-953d-9827c6c29b37.png)
 
 💡Cmd command it executes:
 <br>![image](https://user-images.githubusercontent.com/71150744/235331805-39ac70a0-42b4-4f71-8ac9-35f028e3b06c.png)
 
-2. Now the Guest account is enabled. However, there is still a local security policy preventing us from logging in with Guest. We created a custom ability in Caldera that exports the local security policy, remvoes Guest from the "SEDenyInteractiveLogon" policy, and writes the policy change. 
+2. Now the Guest account is enabled. However, there is still a local security policy preventing us from logging in with Guest. We created a custom ability in CALDERA that exports the local security policy, remvoes Guest from the "SEDenyInteractiveLogon" policy, and writes the policy change. 
 <br>![image](https://user-images.githubusercontent.com/71150744/235331812-05a98524-d75d-41d9-8408-2e9060dadf5d.png)
 <br>![image](https://user-images.githubusercontent.com/71150744/235331825-d96a75bc-5d54-4edd-b22c-f30de05889c3.png)
 
@@ -34,7 +34,7 @@
 
 # TTP2: Masquerading: Match Legitimate Name or Location (T1036.005)
 
-1. Put script on github, originally caldera provided one liner that wouldn't run, we changed it to a script and it did run, had caldera run script through an invoke-webrequest command instead
+1. Put script on github, originally CALDERA provided one liner that wouldn't run, we changed it to a script and it did run, had CALDERA run script through an invoke-webrequest command instead
 <br> script: https://github.com/JoeyTaubert/SEC-350-Threat-Hunting/blob/main/machete-masquerede.ps1
 <br> ![image](https://user-images.githubusercontent.com/71150667/235414397-77520114-5c38-4797-b93f-db22cc00cfc4.png)
 <br> ![image](https://user-images.githubusercontent.com/71150667/235414464-54dfa01a-5d48-4431-bd66-ecc83e9e735f.png)
@@ -57,7 +57,7 @@
 <br><code>NET STOP WazuhSvc</code>
 <br><code>NET START WazuhSvc</code>
 
-3. Run the Caldera emulation to masquerade a malicious file as <code>svchost.exe</code>
+3. Run the CALDERA emulation to masquerade a malicious file as <code>svchost.exe</code>
 
 
 4. Find the associated log entry in Wazuh
@@ -75,7 +75,7 @@
 <br> ![image](https://user-images.githubusercontent.com/71150667/235415968-7c4aed9d-49ae-4bae-b3e4-5c65c02a5e02.png)
 <br> ![image](https://user-images.githubusercontent.com/71150667/235416001-6393c774-e034-4887-9149-8dd82530cbb7.png)
 
-3. Run caldera operation with both registry edit TTP and the malicious cmdlet restarting explorer.exe automatically, after which the user wont have any desktop icons which is something malware might do or an attacker might do to scare the target
+3. Run CALDERA operation with both registry edit TTP and the malicious cmdlet restarting explorer.exe automatically, after which the user wont have any desktop icons which is something malware might do or an attacker might do to scare the target
 <br> ![image](https://user-images.githubusercontent.com/71150667/235416177-7610dd2e-74ed-438c-b1a0-9ef5ddf7d205.png)
 <br> cleanup: ![image](https://user-images.githubusercontent.com/71150667/235416207-ce6d8776-d500-4e72-a2d4-dd9004c05711.png)
 
